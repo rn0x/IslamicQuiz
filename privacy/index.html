@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سياسة الخصوصية | Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .lang-switch {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .lang-switch button {
+            background: #fff;
+            border: 2px solid #007bff;
+            color: #007bff;
+            padding: 8px 20px;
+            margin: 0 5px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .lang-switch button.active {
+            background: #007bff;
+            color: #fff;
+        }
+        
+        .content {
+            background: #fff;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+        }
+        
+        h1 {
+            color: #1a1a2e;
+            font-size: 2em;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 0.95em;
+        }
+        
+        h2 {
+            color: #16213e;
+            font-size: 1.3em;
+            margin: 30px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eee;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .highlight-box {
+            background: #e8f4f8;
+            border-right: 4px solid #007bff;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        
+        .highlight-box ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .highlight-box li {
+            padding: 8px 0;
+            padding-right: 25px;
+            position: relative;
+        }
+        
+        .highlight-box li::before {
+            content: "✓";
+            position: absolute;
+            right: 0;
+            color: #28a745;
+            font-weight: bold;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #eee;
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        .contact {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        
+        /* English styles */
+        [dir="ltr"] .highlight-box {
+            border-right: none;
+            border-left: 4px solid #007bff;
+        }
+        
+        [dir="ltr"] .highlight-box li {
+            padding-right: 0;
+            padding-left: 25px;
+        }
+        
+        [dir="ltr"] .highlight-box li::before {
+            right: auto;
+            left: 0;
+        }
+        
+        @media (max-width: 600px) {
+            .content {
+                padding: 25px;
+            }
+            
+            h1 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Language Switcher -->
+        <div class="lang-switch">
+            <button onclick="setLang('ar')" id="btn-ar" class="active">العربية</button>
+            <button onclick="setLang('en')" id="btn-en">English</button>
+        </div>
+
+        <!-- Arabic Content -->
+        <div id="content-ar" class="content">
+            <h1>🔒 سياسة الخصوصية</h1>
+            <p class="subtitle">آخر تحديث: 20 مارس 2025</p>
+
+            <div class="highlight-box">
+                <strong>ملخص سريع:</strong>
+                <ul>
+                    <li>لا نجمع أي بيانات شخصية</li>
+                    <li>لا نستخدم الإنترنت</li>
+                    <li>كل البيانات تبقى في جهازك</li>
+                    <li>لا إعلانات، لا تتبع</li>
+                </ul>
+            </div>
+
+            <h2>1. المعلومات التي نجمعها</h2>
+            <p>
+                <strong>لا نجمع أي معلومات شخصية.</strong> التطبيق يعمل بالكامل offline ولا يطلب:
+            </p>
+            <ul style="margin: 15px 0; padding-right: 20px;">
+                <li>اسم أو بريد إلكتروني</li>
+                <li>رقم هاتف أو موقع جغرافي</li>
+                <li>صلاحيات غير ضرورية</li>
+            </ul>
+
+            <h2>2. البيانات المحلية فقط</h2>
+            <p>
+                التقدم والإعدادات تُحفظ في <strong>LocalStorage</strong> جهازك فقط. هذه البيانات:
+            </p>
+            <ul style="margin: 15px 0; padding-right: 20px;">
+                <li>لا تُرسل لأي خادم</li>
+                <li>تُحذف عند حذف التطبيق</li>
+                <li>لا يمكننا الوصول إليها</li>
+            </ul>
+
+            <h2>3. الأذونات المطلوبة</h2>
+            <p>
+                <strong>لا يوجد.</strong> التطبيق لا يطلب أي صلاحيات:
+            </p>
+            <div class="highlight-box">
+                <ul>
+                    <li>❌ لا وصول للإنترنت</li>
+                    <li>❌ لا وصول للتخزين الخارجي</li>
+                    <li>❌ لا وصول للكاميرا أو الميكروفون</li>
+                    <li>❌ لا وصول للجهات أو الرسائل</li>
+                </ul>
+            </div>
+
+            <h2>4. الأطفال</h2>
+            <p>
+                التطبيق آمن للأطفال (COPPA compliant). لا يوجد محتوى غير لائق أو إعلانات.
+            </p>
+
+            <h2>5. التحديثات</h2>
+            <p>
+                قد نُحدّث هذه السياسة. التغييرات الجوهرية سيتم إشعار المستخدم بها.
+            </p>
+
+            <div class="contact">
+                <strong>📧 للاستفسار:</strong><br>
+                rn0x.me@gmail.com
+            </div>
+
+            <div class="footer">
+                © 2025 - جميع الحقوق محفوظة
+            </div>
+        </div>
+
+        <!-- English Content -->
+        <div id="content-en" class="content" style="display: none;" dir="ltr">
+            <h1>🔒 Privacy Policy</h1>
+            <p class="subtitle">Last Updated: March 20, 2025</p>
+
+            <div class="highlight-box">
+                <strong>Quick Summary:</strong>
+                <ul>
+                    <li>No personal data collected</li>
+                    <li>No internet required</li>
+                    <li>All data stays on your device</li>
+                    <li>No ads, no tracking</li>
+                </ul>
+            </div>
+
+            <h2>1. Information We Collect</h2>
+            <p>
+                <strong>We do not collect any personal information.</strong> The app works completely offline and does NOT request:
+            </p>
+            <ul style="margin: 15px 0; padding-left: 20px;">
+                <li>Name or email address</li>
+                <li>Phone number or location</li>
+                <li>Unnecessary permissions</li>
+            </ul>
+
+            <h2>2. Local Data Only</h2>
+            <p>
+                Progress and settings are saved in your device's <strong>LocalStorage</strong> only. This data:
+            </p>
+            <ul style="margin: 15px 0; padding-left: 20px;">
+                <li>Never sent to any server</li>
+                <li>Deleted when app is uninstalled</li>
+                <li>We cannot access it</li>
+            </ul>
+
+            <h2>3. Permissions Required</h2>
+            <p>
+                <strong>None.</strong> The app does not request ANY permissions:
+            </p>
+            <div class="highlight-box">
+                <ul>
+                    <li>❌ No internet access</li>
+                    <li>❌ No external storage access</li>
+                    <li>❌ No camera or microphone access</li>
+                    <li>❌ No contacts or SMS access</li>
+                </ul>
+            </div>
+
+            <h2>4. Children</h2>
+            <p>
+                The app is safe for children (COPPA compliant). No inappropriate content or ads.
+            </p>
+
+            <h2>5. Updates</h2>
+            <p>
+                We may update this policy. Users will be notified of significant changes.
+            </p>
+
+            <div class="contact">
+                <strong>📧 Contact:</strong><br>
+                rn0x.me@gmail.com
+            </div>
+
+            <div class="footer">
+                © 2025 - All Rights Reserved
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function setLang(lang) {
+            const arContent = document.getElementById('content-ar');
+            const enContent = document.getElementById('content-en');
+            const btnAr = document.getElementById('btn-ar');
+            const btnEn = document.getElementById('btn-en');
+            const html = document.documentElement;
+
+            if (lang === 'ar') {
+                arContent.style.display = 'block';
+                enContent.style.display = 'none';
+                btnAr.classList.add('active');
+                btnEn.classList.remove('active');
+                html.setAttribute('dir', 'rtl');
+                html.setAttribute('lang', 'ar');
+            } else {
+                arContent.style.display = 'none';
+                enContent.style.display = 'block';
+                btnAr.classList.remove('active');
+                btnEn.classList.add('active');
+                html.setAttribute('dir', 'ltr');
+                html.setAttribute('lang', 'en');
+            }
+        }
+    </script>
+</body>
+</html>

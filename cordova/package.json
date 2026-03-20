@@ -1,0 +1,42 @@
+{
+  "name": "com.rn0x.islamicquiz",
+  "displayName": "Islamic Quiz",
+  "version": "1.0.1",
+  "description": "A sample Apache Cordova application that responds to the deviceready event.",
+  "main": "index.js",
+  "scripts": {
+    "device": "cordova run android --device",
+    "android:build": "cordova build android --release",
+    "android:apk": "cordova build android --release -- --packageType=apk",
+    "android:aab": "cordova build android --release -- --packageType=bundle",
+    "android:bundle": "cordova build android --release -- --packageTypjetifiere=bundle",
+    "android": "cordova platform add android@latest",
+    "re-android": "cordova platform rm android && cordova platform add android@latest",
+    "logcat": "adb logcat",
+    "log": "adb logcat | Select-String INFO:CONSOLE",
+    "clean": "cordova clean && npm cache clean --force",
+    "keytool": "node keytool.mjs",
+    "rm": "rmdir /s /q node_modules platforms plugins && del package-lock.json && npm run android",
+    "rm-linux": "rm -rf node_modules platforms plugins && rm package-lock.json && npm run android"
+  },
+  "author": {
+    "name": "rn0x",
+    "email": "rn0x.me@gmail.com",
+    "url": "https://i8x.net"
+  },
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "cordova-android": "^15.0.0",
+    "cordova-plugin-navigationbar-color": "file:my-plugins/cordova-plugin-navigationbar-color",
+    "cordova-plugin-statusbar": "file:my-plugins/cordova-plugin-statusbar"
+  },
+  "cordova": {
+    "plugins": {
+      "cordova-plugin-navigationbar-color": {},
+      "cordova-plugin-statusbar": {}
+    },
+    "platforms": [
+      "android"
+    ]
+  }
+}

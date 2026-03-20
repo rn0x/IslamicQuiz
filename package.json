@@ -1,0 +1,43 @@
+{
+  "name": "com.rn0x.islamicquiz",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:win": "rmdir /s /q cordova\\www && vite build && move dist cordova\\www",
+    "build:linux": "rm -rf cordova/www && vite build && mv dist cordova/www",
+    "preview": "vite preview",
+    "device": "cd cordova && cordova run android --device",
+    "android:build": "cd cordova && cordova build android --release",
+    "android:apk": "cd cordova && cordova build android --release -- --packageType=apk",
+    "android:aab": "cd cordova && cordova build android --release -- --packageType=bundle",
+    "android:bundle": "cd cordova && cordova build android --release -- --packageTypjetifiere=bundle",
+    "android": "cd cordova && cordova platform add android@latest",
+    "re-android": "cd cordova && cordova platform rm android && cordova platform add android@latest",
+    "logcat": "adb logcat",
+    "log": "adb logcat | Select-String INFO:CONSOLE",
+    "clean": "cd cordova && cordova clean && npm cache clean --force",
+    "keytool": "cd cordova && node keytool.mjs",
+    "rm": "cd cordova && rmdir /s /q node_modules platforms plugins && del package-lock.json && npm run android",
+    "rm-linux": "cd cordova && rm -rf node_modules platforms plugins && rm package-lock.json && npm run android"
+  },
+  "author": {
+    "name": "rn0x",
+    "email": "rn0x.me@gmail.com",
+    "url": "https://i8x.net"
+  },
+  "dependencies": {
+    "lucide-react": "^0.294.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.30.3"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.8"
+  }
+}

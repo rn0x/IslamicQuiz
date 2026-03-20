@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.rn0x.islamicquiz" version="1.0.1" xmlns="http://www.w3.org/ns/widgets"
+    xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>أسئلة إسلامية</name>
+    <description>
+        نافذة تستطيع من خلالها تقويم مستواك في العلوم الشرعية، وتطوير حصيلتك العلمية في
+        مجالات متنوعة.
+    </description>
+    <author email="rn0x.me@gmail.com" href="https://i8x.net">
+        rn0x
+    </author>
+    <content src="index.html" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+
+
+w   <preference name="android-compileSdkVersion" value="36" />
+    <preference name="android-minSdkVersion" value="26" />
+    <!-- Preferences -->
+    <preference name="KeepRunning" value="true" />
+    <preference name="loglevel" value="DEBUG" />
+    <preference name="Fullscreen" value="false" />
+    <preference name="DisallowOverscroll" value="true" />
+    <preference name="NavigationBarLight" value="true" />
+    <preference name="Orientation" value="portrait" />
+    <preference name="BackgroundColor" value="#0f172a" />
+    <preference name="HideKeyboardFormAccessoryBar" value="true" />
+    <preference name="NavigationBarBackgroundColor" value="#1e293b" />
+    <preference name="SplashScreenBackgroundColor" value="#0f172a" />
+    <preference name="StatusBarBackgroundColor" value="#1e293b" />
+    <preference name="StatusBarOverlaysWebView" value="false" />
+    <preference name="StatusBarStyle" value="lightcontent" />
+
+    <!-- ✅ الأيقونات والسبلاش (Android) -->
+    <platform name="android">
+
+        <!-- Preferences (Android) -->
+        <preference name="AndroidPersistentFileLocation" value="Compatibility" />
+        <preference name="AndroidLaunchMode" value="singleInstance" />
+        <preference name="AndroidXEnabled" value="true" />
+
+        <icon density="mdpi" src="res/mipmap-mdpi/ic_launcher.png" />
+        <icon density="hdpi" src="res/mipmap-hdpi/ic_launcher.png" />
+        <icon density="xhdpi" src="res/mipmap-xhdpi/ic_launcher.png" />
+        <icon density="xxhdpi" src="res/mipmap-xxhdpi/ic_launcher.png" />
+        <icon density="xxxhdpi" src="res/mipmap-xxxhdpi/ic_launcher.png" />
+
+
+        <!-- Splash Screen settings -->
+        <preference name="AutoHideSplashScreen" value="true" />
+        <preference name="FadeSplashScreen" value="false" />
+        <preference name="SplashScreenDelay" value="2000" />
+        <preference name="AndroidWindowSplashScreenBackground" value="#0f172a" />
+        <preference name="AndroidWindowSplashScreenAnimatedIcon" value="res/splash.png" />
+    </platform>
+</widget>
