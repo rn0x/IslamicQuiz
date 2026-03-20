@@ -23,6 +23,7 @@
     "rm": "cd cordova && rmdir /s /q node_modules platforms plugins && del package-lock.json && npm run android",
     "rm-linux": "cd cordova && rm -rf node_modules platforms plugins && rm package-lock.json && npm run android"
   },
+  "license": "MIT",
   "author": {
     "name": "rn0x",
     "email": "rn0x.me@gmail.com",

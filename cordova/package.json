@@ -24,7 +24,7 @@
     "email": "rn0x.me@gmail.com",
     "url": "https://i8x.net"
   },
-  "license": "Apache-2.0",
+  "license": "MIT",
   "devDependencies": {
     "cordova-android": "^15.0.0",
     "cordova-plugin-navigationbar-color": "file:my-plugins/cordova-plugin-navigationbar-color",
